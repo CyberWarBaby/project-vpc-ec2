@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and fill in your own values.
+# terraform.tfvars should NOT be committed — it's already in .gitignore.
+
+my_ip    = "YOUR_PUBLIC_IP/32"   # find yours at https://checkip.amazonaws.com
+key_name = "your-ec2-key-pair-name"
